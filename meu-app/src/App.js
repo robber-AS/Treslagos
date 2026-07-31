@@ -14,6 +14,7 @@ function App() {
       <h1>Meu primeiro APP Em React </h1>
       <img src={logo} alt="Logo" />
       <img src={capturar} alt="capturar" width="200" />
+      oi
     </div>
 
   );
